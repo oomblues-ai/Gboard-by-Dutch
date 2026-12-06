@@ -1,5 +1,137 @@
 <?xml version="1.0" encoding="utf-8"?>
 <settings-text locales="en">
+    <string name="gboard_patches_key_effects_title">
+        <translation locale="en">Key Press Visual Effects</translation>
+    </string>
+    <string name="gboard_patches_key_effects_summary">
+        <translation locale="en">Add animated color effects behind the keyboard keys and keycaps.</translation>
+    </string>
+    <string name="gboard_patches_key_effects_section">
+        <translation locale="en">Visual effects</translation>
+    </string>
+    <string name="gboard_patches_key_effects_enabled_title">
+        <translation locale="en">Enable key press effects</translation>
+    </string>
+    <string name="gboard_patches_key_effects_enabled_summary">
+        <translation locale="en">Show the selected effects when you press a key.</translation>
+    </string>
+    <string name="gboard_patches_key_effects_background_title">
+        <translation locale="en">Keyboard underlay</translation>
+    </string>
+    <string name="gboard_patches_key_effects_background_summary">
+        <translation locale="en">Choose the animation behind the key grid.</translation>
+    </string>
+    <string name="gboard_patches_key_effects_key_color_title">
+        <translation locale="en">Keycap effect</translation>
+    </string>
+    <string name="gboard_patches_key_effects_key_color_summary">
+        <translation locale="en">Choose the animation behind the pressed key label.</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_title">
+        <translation locale="en">Keyboard palette</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_summary">
+        <translation locale="en">Choose colors for the keyboard underlay effect.</translation>
+    </string>
+    <string name="gboard_patches_key_effects_key_palette_title">
+        <translation locale="en">Keycap palette</translation>
+    </string>
+    <string name="gboard_patches_key_effects_key_palette_summary">
+        <translation locale="en">Choose colors for the pressed key effect.</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_title">
+        <translation locale="en">Effect intensity</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_summary">
+        <translation locale="en">Set the strength of the visual effects.</translation>
+    </string>
+    <string name="gboard_patches_key_effects_off">
+        <translation locale="en">Off</translation>
+    </string>
+    <string name="gboard_patches_key_effects_splash">
+        <translation locale="en">Paint splash</translation>
+    </string>
+    <string name="gboard_patches_key_effects_bubbles">
+        <translation locale="en">Bubbles</translation>
+    </string>
+    <string name="gboard_patches_key_effects_watercolor">
+        <translation locale="en">Watercolor</translation>
+    </string>
+    <string name="gboard_patches_key_effects_soft_halo">
+        <translation locale="en">Soft halo</translation>
+    </string>
+    <string name="gboard_patches_key_effects_watercolor_wave">
+        <translation locale="en">Watercolor wave</translation>
+    </string>
+    <string name="gboard_patches_key_effects_color_wave">
+        <translation locale="en">Color wave</translation>
+    </string>
+    <string name="gboard_patches_key_effects_color_sweep">
+        <translation locale="en">Color sweep</translation>
+    </string>
+    <string name="gboard_patches_key_effects_blossom">
+        <translation locale="en">Blossom</translation>
+    </string>
+    <string name="gboard_patches_key_effects_paw">
+        <translation locale="en">Paw prints</translation>
+    </string>
+    <string name="gboard_patches_key_effects_solid">
+        <translation locale="en">Solid fill</translation>
+    </string>
+    <string name="gboard_patches_key_effects_ink_drop">
+        <translation locale="en">Ink drop</translation>
+    </string>
+    <string name="gboard_patches_key_effects_gradient">
+        <translation locale="en">Gradient</translation>
+    </string>
+    <string name="gboard_patches_key_effects_border">
+        <translation locale="en">Neon border</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_rainbow">
+        <translation locale="en">Rainbow</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_mint_sky">
+        <translation locale="en">Mint and sky</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_pastel_pop">
+        <translation locale="en">Pastel pop</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_ocean_teal">
+        <translation locale="en">Ocean and teal</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_peach_sky">
+        <translation locale="en">Peach and sky</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_spring">
+        <translation locale="en">Spring</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_sunset_berry">
+        <translation locale="en">Sunset and berry</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_neon_violet">
+        <translation locale="en">Neon violet</translation>
+    </string>
+    <string name="gboard_patches_key_effects_palette_emerald_ice">
+        <translation locale="en">Emerald and ice</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_20">
+        <translation locale="en">20%</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_40">
+        <translation locale="en">40%</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_60">
+        <translation locale="en">60%</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_80">
+        <translation locale="en">80%</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_85">
+        <translation locale="en">85%</translation>
+    </string>
+    <string name="gboard_patches_key_effects_intensity_100">
+        <translation locale="en">100%</translation>
+    </string>
     <string name="gboard_patches_frosted_glass_title">
         <translation locale="en">Frosted Glass</translation>
     </string>

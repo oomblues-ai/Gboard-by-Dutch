@@ -17,6 +17,8 @@ import patches.gboard.features.cursortrackpad.gboardCursorTrackpadFlagValuePatch
 import patches.gboard.features.cursortrackpad.gboardCursorTrackpadPreferencePatch
 import patches.gboard.features.editingaccesspoints.gboardEditingAccessPointsFeatureMarkerPatch
 import patches.gboard.features.editingaccesspoints.gboardEditingAccessPointsLifecyclePatch
+import patches.gboard.features.keyeffects.gboardKeyEffectsFeatureMarkerPatch
+import patches.gboard.features.keyeffects.gboardKeyEffectsLifecyclePatch
 import patches.gboard.features.manualincognito.gboardManualIncognitoFeatureMarkerPatch
 import patches.gboard.features.manualincognito.gboardManualIncognitoLifecyclePatch
 import patches.gboard.features.manualincognito.gboardManualIncognitoPolicyPatch
@@ -150,6 +152,22 @@ val gboardSimpleCalculatorPatch = gboardPublicResourcePatch(
         gboardPatchesSettingsPatch,
         gboardCalculatorFeatureMarkerPatch,
         gboardCalculatorLifecyclePatch,
+    )
+}
+
+@Suppress("unused")
+val gboardKeyPressVisualEffectsPatch = gboardPublicResourcePatch(
+    featureId = "key_press_effects",
+    name = "Key Press Visual Effects",
+    description = "Add layered keyboard-underlay and keycap visual effects with customizable palettes.",
+    default = true,
+) {
+    compatibleWith(COMPATIBILITY_GBOARD)
+
+    dependsOn(
+        gboardPatchesSettingsPatch,
+        gboardKeyEffectsFeatureMarkerPatch,
+        gboardKeyEffectsLifecyclePatch,
     )
 }
 

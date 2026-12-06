@@ -114,6 +114,12 @@ An opaque keyboard panel can cover the blur entirely. **Follow theme** uses the 
 
 **When it still looks solid or flickers:** Live blur requires Android 12+ and device support for cross-window blur. Try with battery saver off if Android has suppressed blur, and test in a second app. Background transparency can still work even when Android cannot blur what is behind it. Keep **Extend to navigation bar** off if the bottom strip flickers or navigation buttons become hard to see. Test Frosted Glass with a plain Dynamic Color theme first. A custom image, a nearly opaque tint or AMOLED black with **Follow theme** can hide the effect.
 
+### Key Press Visual Effects
+
+Select **Key Press Visual Effects** in Morphe. In Gboard, open **Patches → Keys, Layout & Symbols → Key Press Visual Effects** and enable the master switch. Choose a keyboard underlay effect, a keycap effect, separate color palettes and an intensity. The underlay animates behind the keys. The keycap effect animates behind the pressed key label. Turn either effect off to keep only the other layer.
+
+The master switch is off by default. Gboard keeps its normal key handling and label drawing. Restart Gboard after installing or updating the patch if the settings entry does not appear.
+
 ### Rounded Keyboard Panel
 
 Open **Patches → Keys, Layout & Symbols → Rounded Keyboard Panel**. Enable it, choose which corners to round and adjust the top and bottom radii. Use a contrasting app background to see the outline, and reopen the keyboard after each change. This affects the panel around the keys. Use **Key Shape Selection** for individual key faces.
